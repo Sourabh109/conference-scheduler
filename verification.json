@@ -1,0 +1,12 @@
+{
+  "tests": 122,
+  "passed": 122,
+  "failed": 0,
+  "skipped": 0,
+  "exitCode": 0,
+  "environment": {
+    "platform": "win32",
+    "release": "10.0.26300",
+    "node": "v24.15.0"
+  }
+}

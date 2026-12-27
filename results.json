@@ -1,0 +1,789 @@
+{
+  "report": {
+    "seed": 42,
+    "dimensions": {
+      "sessions": 24,
+      "speakers": 12,
+      "rooms": 4,
+      "slots": 6
+    },
+    "scoreMeaning": "Lower is better. Slot distance costs 2 per slot; room mismatch costs 3.",
+    "strategies": [
+      {
+        "name": "Constraint search",
+        "score": 106,
+        "milliseconds": 12.75,
+        "nodes": 24,
+        "domainChecks": 4064,
+        "matchingChecks": 24,
+        "restarts": 0,
+        "limitReached": false
+      },
+      {
+        "name": "Local search",
+        "score": 75,
+        "milliseconds": 28.04,
+        "includesInitialization": false,
+        "rounds": 8,
+        "neighborChecks": 2484,
+        "feasibilityChecks": 196
+      }
+    ],
+    "validation": "Both schedules passed independent validation"
+  },
+  "conference": {
+    "slots": 6,
+    "rooms": [
+      {
+        "id": "R1",
+        "capacity": 60
+      },
+      {
+        "id": "R2",
+        "capacity": 80
+      },
+      {
+        "id": "R3",
+        "capacity": 100
+      },
+      {
+        "id": "R4",
+        "capacity": 140
+      }
+    ],
+    "speakers": [
+      {
+        "id": "P5",
+        "available": [
+          0,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "id": "P2",
+        "available": [
+          0,
+          1,
+          3,
+          5
+        ]
+      },
+      {
+        "id": "P10",
+        "available": [
+          0,
+          1,
+          3,
+          5
+        ]
+      },
+      {
+        "id": "P8",
+        "available": [
+          0,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "id": "P7",
+        "available": [
+          0,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "id": "P9",
+        "available": [
+          1,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P11",
+        "available": [
+          1,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P12",
+        "available": [
+          0,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "id": "P3",
+        "available": [
+          0,
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "id": "P6",
+        "available": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P1",
+        "available": [
+          1,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "P4",
+        "available": [
+          0,
+          1,
+          2,
+          5
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "id": "S18",
+        "speakerId": "P7",
+        "attendees": 38,
+        "predecessors": [
+          "S23"
+        ],
+        "preferredSlot": 5,
+        "preferredRoom": "R1"
+      },
+      {
+        "id": "S11",
+        "speakerId": "P12",
+        "attendees": 54,
+        "predecessors": [],
+        "preferredSlot": 1,
+        "preferredRoom": "R4"
+      },
+      {
+        "id": "S10",
+        "speakerId": "P2",
+        "attendees": 122,
+        "predecessors": [],
+        "preferredSlot": 0,
+        "preferredRoom": "R4"
+      },
+      {
+        "id": "S14",
+        "speakerId": "P2",
+        "attendees": 41,
+        "predecessors": [],
+        "preferredSlot": 3,
+        "preferredRoom": "R2"
+      },
+      {
+        "id": "S16",
+        "speakerId": "P8",
+        "attendees": 51,
+        "predecessors": [],
+        "preferredSlot": 4,
+        "preferredRoom": "R4"
+      },
+      {
+        "id": "S22",
+        "speakerId": "P9",
+        "attendees": 50,
+        "predecessors": [
+          "S13"
+        ],
+        "preferredSlot": 0,
+        "preferredRoom": "R2"
+      },
+      {
+        "id": "S24",
+        "speakerId": "P6",
+        "attendees": 45,
+        "predecessors": [
+          "S18"
+        ],
+        "preferredSlot": 5,
+        "preferredRoom": "R4"
+      },
+      {
+        "id": "S1",
+        "speakerId": "P11",
+        "attendees": 62,
+        "predecessors": [],
+        "preferredSlot": 4,
+        "preferredRoom": "R3"
+      },
+      {
+        "id": "S3",
+        "speakerId": "P12",
+        "attendees": 98,
+        "predecessors": [
+          "S23"
+        ],
+        "preferredSlot": 1,
+        "preferredRoom": "R4"
+      },
+      {
+        "id": "S20",
+        "speakerId": "P1",
+        "attendees": 67,
+        "predecessors": [],
+        "preferredSlot": 5,
+        "preferredRoom": "R4"
+      },
+      {
+        "id": "S23",
+        "speakerId": "P10",
+        "attendees": 56,
+        "predecessors": [],
+        "preferredSlot": 0,
+        "preferredRoom": "R2"
+      },
+      {
+        "id": "S17",
+        "speakerId": "P7",
+        "attendees": 83,
+        "predecessors": [],
+        "preferredSlot": 3,
+        "preferredRoom": "R3"
+      },
+      {
+        "id": "S21",
+        "speakerId": "P3",
+        "attendees": 43,
+        "predecessors": [
+          "S14"
+        ],
+        "preferredSlot": 5,
+        "preferredRoom": "R3"
+      },
+      {
+        "id": "S12",
+        "speakerId": "P1",
+        "attendees": 116,
+        "predecessors": [],
+        "preferredSlot": 1,
+        "preferredRoom": "R3"
+      },
+      {
+        "id": "S6",
+        "speakerId": "P9",
+        "attendees": 38,
+        "predecessors": [
+          "S18"
+        ],
+        "preferredSlot": 2,
+        "preferredRoom": "R3"
+      },
+      {
+        "id": "S4",
+        "speakerId": "P11",
+        "attendees": 75,
+        "predecessors": [
+          "S10"
+        ],
+        "preferredSlot": 4,
+        "preferredRoom": "R4"
+      },
+      {
+        "id": "S19",
+        "speakerId": "P5",
+        "attendees": 109,
+        "predecessors": [],
+        "preferredSlot": 3,
+        "preferredRoom": "R4"
+      },
+      {
+        "id": "S9",
+        "speakerId": "P4",
+        "attendees": 88,
+        "predecessors": [],
+        "preferredSlot": 0,
+        "preferredRoom": "R2"
+      },
+      {
+        "id": "S7",
+        "speakerId": "P4",
+        "attendees": 68,
+        "predecessors": [],
+        "preferredSlot": 0,
+        "preferredRoom": "R1"
+      },
+      {
+        "id": "S13",
+        "speakerId": "P5",
+        "attendees": 77,
+        "predecessors": [],
+        "preferredSlot": 5,
+        "preferredRoom": "R3"
+      },
+      {
+        "id": "S15",
+        "speakerId": "P8",
+        "attendees": 52,
+        "predecessors": [],
+        "preferredSlot": 5,
+        "preferredRoom": "R3"
+      },
+      {
+        "id": "S2",
+        "speakerId": "P10",
+        "attendees": 50,
+        "predecessors": [],
+        "preferredSlot": 2,
+        "preferredRoom": "R3"
+      },
+      {
+        "id": "S8",
+        "speakerId": "P6",
+        "attendees": 94,
+        "predecessors": [],
+        "preferredSlot": 5,
+        "preferredRoom": "R3"
+      },
+      {
+        "id": "S5",
+        "speakerId": "P3",
+        "attendees": 67,
+        "predecessors": [
+          "S18"
+        ],
+        "preferredSlot": 2,
+        "preferredRoom": "R2"
+      }
+    ]
+  },
+  "timetable": [
+    {
+      "slot": 1,
+      "room": "R1",
+      "session": "S23",
+      "speaker": "P10",
+      "attendees": 56
+    },
+    {
+      "slot": 1,
+      "room": "R2",
+      "session": "S13",
+      "speaker": "P5",
+      "attendees": 77
+    },
+    {
+      "slot": 1,
+      "room": "R3",
+      "session": "S9",
+      "speaker": "P4",
+      "attendees": 88
+    },
+    {
+      "slot": 1,
+      "room": "R4",
+      "session": "S10",
+      "speaker": "P2",
+      "attendees": 122
+    },
+    {
+      "slot": 2,
+      "room": "R1",
+      "session": "S18",
+      "speaker": "P7",
+      "attendees": 38
+    },
+    {
+      "slot": 2,
+      "room": "R2",
+      "session": "S7",
+      "speaker": "P4",
+      "attendees": 68
+    },
+    {
+      "slot": 2,
+      "room": "R3",
+      "session": "S3",
+      "speaker": "P12",
+      "attendees": 98
+    },
+    {
+      "slot": 2,
+      "room": "R4",
+      "session": "S12",
+      "speaker": "P1",
+      "attendees": 116
+    },
+    {
+      "slot": 3,
+      "room": "R1",
+      "session": "S11",
+      "speaker": "P12",
+      "attendees": 54
+    },
+    {
+      "slot": 3,
+      "room": "R2",
+      "session": "S5",
+      "speaker": "P3",
+      "attendees": 67
+    },
+    {
+      "slot": 3,
+      "room": "R3",
+      "session": "S6",
+      "speaker": "P9",
+      "attendees": 38
+    },
+    {
+      "slot": 3,
+      "room": "R4",
+      "session": "S19",
+      "speaker": "P5",
+      "attendees": 109
+    },
+    {
+      "slot": 4,
+      "room": "R1",
+      "session": "S2",
+      "speaker": "P10",
+      "attendees": 50
+    },
+    {
+      "slot": 4,
+      "room": "R2",
+      "session": "S14",
+      "speaker": "P2",
+      "attendees": 41
+    },
+    {
+      "slot": 4,
+      "room": "R3",
+      "session": "S17",
+      "speaker": "P7",
+      "attendees": 83
+    },
+    {
+      "slot": 4,
+      "room": "R4",
+      "session": "S16",
+      "speaker": "P8",
+      "attendees": 51
+    },
+    {
+      "slot": 5,
+      "room": "R1",
+      "session": "S15",
+      "speaker": "P8",
+      "attendees": 52
+    },
+    {
+      "slot": 5,
+      "room": "R2",
+      "session": "S22",
+      "speaker": "P9",
+      "attendees": 50
+    },
+    {
+      "slot": 5,
+      "room": "R3",
+      "session": "S8",
+      "speaker": "P6",
+      "attendees": 94
+    },
+    {
+      "slot": 5,
+      "room": "R4",
+      "session": "S4",
+      "speaker": "P11",
+      "attendees": 75
+    },
+    {
+      "slot": 6,
+      "room": "R1",
+      "session": "S21",
+      "speaker": "P3",
+      "attendees": 43
+    },
+    {
+      "slot": 6,
+      "room": "R2",
+      "session": "S24",
+      "speaker": "P6",
+      "attendees": 45
+    },
+    {
+      "slot": 6,
+      "room": "R3",
+      "session": "S1",
+      "speaker": "P11",
+      "attendees": 62
+    },
+    {
+      "slot": 6,
+      "room": "R4",
+      "session": "S20",
+      "speaker": "P1",
+      "attendees": 67
+    }
+  ],
+  "initialSchedule": [
+    {
+      "sessionId": "S18",
+      "slot": 1,
+      "roomId": "R2"
+    },
+    {
+      "sessionId": "S11",
+      "slot": 2,
+      "roomId": "R1"
+    },
+    {
+      "sessionId": "S10",
+      "slot": 0,
+      "roomId": "R4"
+    },
+    {
+      "sessionId": "S14",
+      "slot": 1,
+      "roomId": "R1"
+    },
+    {
+      "sessionId": "S16",
+      "slot": 3,
+      "roomId": "R2"
+    },
+    {
+      "sessionId": "S22",
+      "slot": 4,
+      "roomId": "R2"
+    },
+    {
+      "sessionId": "S24",
+      "slot": 4,
+      "roomId": "R3"
+    },
+    {
+      "sessionId": "S1",
+      "slot": 5,
+      "roomId": "R3"
+    },
+    {
+      "sessionId": "S3",
+      "slot": 1,
+      "roomId": "R3"
+    },
+    {
+      "sessionId": "S20",
+      "slot": 5,
+      "roomId": "R4"
+    },
+    {
+      "sessionId": "S23",
+      "slot": 0,
+      "roomId": "R1"
+    },
+    {
+      "sessionId": "S17",
+      "slot": 3,
+      "roomId": "R3"
+    },
+    {
+      "sessionId": "S21",
+      "slot": 5,
+      "roomId": "R1"
+    },
+    {
+      "sessionId": "S12",
+      "slot": 1,
+      "roomId": "R4"
+    },
+    {
+      "sessionId": "S6",
+      "slot": 5,
+      "roomId": "R2"
+    },
+    {
+      "sessionId": "S4",
+      "slot": 4,
+      "roomId": "R4"
+    },
+    {
+      "sessionId": "S19",
+      "slot": 2,
+      "roomId": "R4"
+    },
+    {
+      "sessionId": "S9",
+      "slot": 0,
+      "roomId": "R3"
+    },
+    {
+      "sessionId": "S7",
+      "slot": 2,
+      "roomId": "R3"
+    },
+    {
+      "sessionId": "S13",
+      "slot": 0,
+      "roomId": "R2"
+    },
+    {
+      "sessionId": "S15",
+      "slot": 4,
+      "roomId": "R1"
+    },
+    {
+      "sessionId": "S2",
+      "slot": 3,
+      "roomId": "R1"
+    },
+    {
+      "sessionId": "S8",
+      "slot": 3,
+      "roomId": "R4"
+    },
+    {
+      "sessionId": "S5",
+      "slot": 2,
+      "roomId": "R2"
+    }
+  ],
+  "improvedSchedule": [
+    {
+      "sessionId": "S18",
+      "slot": 1,
+      "roomId": "R1"
+    },
+    {
+      "sessionId": "S11",
+      "slot": 2,
+      "roomId": "R1"
+    },
+    {
+      "sessionId": "S10",
+      "slot": 0,
+      "roomId": "R4"
+    },
+    {
+      "sessionId": "S14",
+      "slot": 3,
+      "roomId": "R2"
+    },
+    {
+      "sessionId": "S16",
+      "slot": 3,
+      "roomId": "R4"
+    },
+    {
+      "sessionId": "S22",
+      "slot": 4,
+      "roomId": "R2"
+    },
+    {
+      "sessionId": "S24",
+      "slot": 5,
+      "roomId": "R2"
+    },
+    {
+      "sessionId": "S1",
+      "slot": 5,
+      "roomId": "R3"
+    },
+    {
+      "sessionId": "S3",
+      "slot": 1,
+      "roomId": "R3"
+    },
+    {
+      "sessionId": "S20",
+      "slot": 5,
+      "roomId": "R4"
+    },
+    {
+      "sessionId": "S23",
+      "slot": 0,
+      "roomId": "R1"
+    },
+    {
+      "sessionId": "S17",
+      "slot": 3,
+      "roomId": "R3"
+    },
+    {
+      "sessionId": "S21",
+      "slot": 5,
+      "roomId": "R1"
+    },
+    {
+      "sessionId": "S12",
+      "slot": 1,
+      "roomId": "R4"
+    },
+    {
+      "sessionId": "S6",
+      "slot": 2,
+      "roomId": "R3"
+    },
+    {
+      "sessionId": "S4",
+      "slot": 4,
+      "roomId": "R4"
+    },
+    {
+      "sessionId": "S19",
+      "slot": 2,
+      "roomId": "R4"
+    },
+    {
+      "sessionId": "S9",
+      "slot": 0,
+      "roomId": "R3"
+    },
+    {
+      "sessionId": "S7",
+      "slot": 1,
+      "roomId": "R2"
+    },
+    {
+      "sessionId": "S13",
+      "slot": 0,
+      "roomId": "R2"
+    },
+    {
+      "sessionId": "S15",
+      "slot": 4,
+      "roomId": "R1"
+    },
+    {
+      "sessionId": "S2",
+      "slot": 3,
+      "roomId": "R1"
+    },
+    {
+      "sessionId": "S8",
+      "slot": 4,
+      "roomId": "R3"
+    },
+    {
+      "sessionId": "S5",
+      "slot": 2,
+      "roomId": "R2"
+    }
+  ]
+}

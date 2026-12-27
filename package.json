@@ -1,0 +1,14 @@
+{
+  "name": "conference-scheduler",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Dependency-free conference scheduling and validation challenge",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/demo.js",
+    "verify": "node src/verify.js",
+    "report": "node src/report.js"
+  }
+}
